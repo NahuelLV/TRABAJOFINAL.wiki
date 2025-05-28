@@ -4,3 +4,5 @@
 
 [Temas a Investigar](https://github.com/NahuelLV/TRABAJOFINAL/wiki/Temas-a-Investigar)
 
+[Aportes del Proyecto](https://github.com/NahuelLV/TRABAJOFINAL/wiki/Aportes-del-Proyecto)
+
