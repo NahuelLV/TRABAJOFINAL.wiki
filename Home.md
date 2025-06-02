@@ -1,8 +1,8 @@
 ## Bienvenido a la pagina donde explicaremos el desarrollo del juego IRONFALL paso a paso:
 ###  Tabla de Contenidos
-[Introducción ](https://github.com/NahuelLV/TRABAJOFINAL/wiki/INTRODUCCION)
+[Introducción ](https://github.com/NahuelLV/TRABAJOFINAL/wiki/01%E2%80%90INTRODUCCION)
 
-[Temas a Investigar](https://github.com/NahuelLV/TRABAJOFINAL/wiki/Temas-a-Investigar)
+[Temas a Investigar](https://github.com/NahuelLV/TRABAJOFINAL/wiki/02%E2%80%90TEMAS-A-INVESTIGAR)
 
-[Aportes del Proyecto](https://github.com/NahuelLV/TRABAJOFINAL/wiki/Aportes-del-Proyecto)
+[Aportes del Proyecto](https://github.com/NahuelLV/TRABAJOFINAL/wiki/03%E2%80%90APORTES-DEL-PROYECTO)
 
