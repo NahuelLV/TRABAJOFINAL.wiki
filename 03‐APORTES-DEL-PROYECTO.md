@@ -54,3 +54,6 @@ IA controla movimiento si no hay órdenes.
 
 ### Batalla:
 ![image](https://github.com/user-attachments/assets/ba7967d1-a985-419d-851b-055f4cd4bcf5)
+
+
+[Volver al menú principal](https://github.com/NahuelLV/TRABAJOFINAL/wiki)
