@@ -43,8 +43,6 @@ IA controla movimiento si no hay órdenes.
 
 
 ## Imágenes Referenciales:
-### Arbol de mejoras:
-![image](https://github.com/user-attachments/assets/7ec16cfc-188a-4f96-868f-31b38170c55a)
 
 ### Unidades:
 ![image](https://github.com/user-attachments/assets/c318247f-7532-425e-99c8-860a622a5734)
