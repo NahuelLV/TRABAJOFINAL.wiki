@@ -1,31 +1,10 @@
-# Aportes del Proyecto sobre el juego IRONFALL
+# Aportes del Proyecto sobre el juego MiragineWar
 ## De qué trata:
-En el modo un jugador, sos un conquistador que va dominando culturas, cada una otorgando nuevas unidades. En multijugador no hay historia, el foco está en la estrategia.
-
-## Mecánicas del Juego:
-### Recolección de Recursos:
-
-Mineros que recolectan oro, manual o automático.
-
-### Construcción y Mejoras:
-
-Sistema de mejoras en árbol tecnológico.
-
-### Control de Unidades:
-
-Microgestión o control general.
-
-Órdenes: atacar, defender, moverse.
-
-### Modos de Combate:
-
-Attack: avance hacia el enemigo.
-
-Defend: defensa de la estatua.
+En el modo un jugador luchas contra la IA para defender tu nexo. En multijugador no hay historia, el foco está en la estrategia.
 
 ### Objetivo:
 
-Destruir la estatua enemiga, eje del imperio rival.
+Destruir el nexo enemigo, eje del imperio rival.
 
 ### Vista y Campo de Batalla:
 
@@ -35,9 +14,9 @@ Destruir la estatua enemiga, eje del imperio rival.
 
 Clic izquierdo: seleccionar unidades.
 
-Botones: atacar, retroceder, defender.
+Botones: movilidad de la cámara.
 
-Teclas numéricas: crear unidades o mejoras.
+Teclas numéricas: seleccionar unidades.
 
 IA controla movimiento si no hay órdenes.
 
@@ -51,6 +30,8 @@ IA controla movimiento si no hay órdenes.
 ![image](https://github.com/user-attachments/assets/136f1a92-15b1-49fa-ae78-949f8a6d1035)
 
 ### Batalla:
+<img width="279" height="167" alt="image" src="https://github.com/user-attachments/assets/12bc0f52-8f8f-4d5e-ac02-1fae51192b86" />
+
 ![image](https://github.com/user-attachments/assets/ba7967d1-a985-419d-851b-055f4cd4bcf5)
 
 
