@@ -23,16 +23,19 @@ IA controla movimiento si no hay órdenes.
 
 ## Imágenes Referenciales:
 
+### Recursos:
+<img width="233" height="230" alt="image" src="https://github.com/user-attachments/assets/0b20b760-4f45-479d-ac51-77e71e82ec47" />
+
+
 ### Unidades:
-![image](https://github.com/user-attachments/assets/c318247f-7532-425e-99c8-860a622a5734)
+<img width="886" height="220" alt="image" src="https://github.com/user-attachments/assets/d574a4fb-740e-41f6-ae69-ce535b20d66a" />
 
 ### Base:
-![image](https://github.com/user-attachments/assets/136f1a92-15b1-49fa-ae78-949f8a6d1035)
+<img width="279" height="167" alt="image" src="https://github.com/user-attachments/assets/7d1ff9d8-4c04-4f72-972b-b7ed8a332442" />
 
 ### Batalla:
-<img width="279" height="167" alt="image" src="https://github.com/user-attachments/assets/12bc0f52-8f8f-4d5e-ac02-1fae51192b86" />
+<img width="886" height="633" alt="image" src="https://github.com/user-attachments/assets/50caf1ee-5c09-41a7-898c-cd8f5bc89dda" />
 
-![image](https://github.com/user-attachments/assets/ba7967d1-a985-419d-851b-055f4cd4bcf5)
 
 
 [Volver al menú principal](https://github.com/NahuelLV/TRABAJOFINAL/wiki)
