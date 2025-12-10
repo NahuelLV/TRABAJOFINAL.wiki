@@ -1,7 +1,7 @@
 # INTRODUCCIÓN
 
 ## Objetivo:
-Desarrollar un videojuego de estrategia online multijugador en red, inspirado en Stick War, donde los jugadores gestionan recursos, entrenan unidades y destruyen la estatua enemiga. Utiliza Java 8 (u431) y el framework LibGDX 1.13.1.
+Desarrollar un videojuego de estrategia online multijugador en red, inspirado en Miragine, donde los jugadores gestionan recursos, crean unidades y destruyen el nexo enemigo. Utiliza Java 8 (u431) y el framework LibGDX 1.13.1.
 
 
 ## Alcance:
@@ -16,17 +16,13 @@ Desarrollar un videojuego de estrategia online multijugador en red, inspirado en
 
 
 ### Alcance mínimo:
--2 unidades básicas: minero y soldado.
+-2 unidades básicas: bestia y soldado.
 
--Mecánica de recolección de oro.
-
--Entrenamiento básico de unidades.
-
--Hasta 3 mejoras (upgrades).
+-Mecánica de recursos(oroy unidades disponibles).
 
 -IA enemiga básica.
 
--Condición de victoria: destruir estatua rival.
+-Condición de victoria: destruir el nexo rival.
 
 ### Alcance deseado:
 -Mejora gráfica.
@@ -37,8 +33,6 @@ Desarrollar un videojuego de estrategia online multijugador en red, inspirado en
 
 -Personalización visual.
 
--Rankings locales.
-
--Más unidades entrenables.
+-Más unidades.
 
 [Volver al menú principal](https://github.com/NahuelLV/TRABAJOFINAL/wiki)
