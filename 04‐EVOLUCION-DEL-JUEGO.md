@@ -1,5 +1,5 @@
 ## Mecánicas elegidas:
-- Mecánica de movimiento: elegimos esa mecánica de movimiento(seleccionamos una unidad o varias manteniendo el click y luego clickeamos donde se necesiten mover) porque es acorde a la lógica del juego y es fácil de implementar.
+- Mecánica de movimiento: elegimos esa mecánica de movimiento(seleccionamos las unidades y se mueven automáticamente en busca del nexo rival) porque es acorde a la lógica del juego y es fácil de implementar.
 - Función de colisiones: hicimos que las unidades puedan colisionar con el entorno(otras unidades y estructuras) para mantenernos fiel a la lógica del juego y permitir que no se superpongan las unidades.
 
 DEMAS MECANICAS Y FUNCIONES EN CURSO!!!
