@@ -18,7 +18,7 @@ Desarrollar un videojuego de estrategia online multijugador en red, inspirado en
 ### Alcance mínimo:
 -2 unidades básicas: bestia y soldado.
 
--Mecánica de recursos(oroy unidades disponibles).
+-Mecánica de recursos(oro y unidades disponibles).
 
 -IA enemiga básica.
 
