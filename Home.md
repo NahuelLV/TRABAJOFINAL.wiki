@@ -1,4 +1,4 @@
-## Bienvenido a la pagina donde explicaremos el desarrollo del juego IRONFALL paso a paso:
+## Bienvenido a la pagina donde explicaremos el desarrollo del juego MiragineWar paso a paso:
 ###  Tabla de Contenidos
 [Introducción ](https://github.com/NahuelLV/TRABAJOFINAL/wiki/01%E2%80%90INTRODUCCION)
 
